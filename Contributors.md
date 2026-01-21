@@ -1215,6 +1215,7 @@ SILVIO
 - [table106](https://github.com/table106)
 - [tanshen-kun](https://github.com/tanshen-kun)
 - [tanzilamd](https://github.com/tanzilamd)
+- Vadrero
 - [faisal-hendra](https://github.com/faisal-hendra)
 - [sudhakarpappu](https://github.com/sudhakarpappu)
 - [sunjie](https://github.com/sj2902732578)
